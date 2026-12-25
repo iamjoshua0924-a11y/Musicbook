@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name         ChordWiki → ScoreViewer Exporter (docId)
 // @namespace    musicbook
-// @version      0.6.5
+// @version      0.6.6
 // @description  ChordWiki 페이지에서 악보 텍스트를 DOM에서 추출해 ScoreViewer로 전송하고 docId로 엽니다.
 // @match        *://*.chordwiki.org/wiki/*
 // @match        *://*.chordwiki.jp/wiki/*
 // @grant        GM_xmlhttpRequest
-// @connect      musicbook-ahpz.onrender.com
+// @connect      api.songbook.kro.kr
 // @connect      *
 // @downloadURL  https://iamjoshua0924-a11y.github.io/Musicbook/public/userscripts/chordwiki-to-scoreviewer.user.js
 // @updateURL    https://iamjoshua0924-a11y.github.io/Musicbook/public/userscripts/chordwiki-to-scoreviewer.user.js
@@ -16,7 +16,7 @@
   'use strict';
 
   // 백엔드(API) / 프론트(뷰어) 분리 배포
-  const BACKEND_ORIGIN = 'https://musicbook-ahpz.onrender.com';
+  const BACKEND_ORIGIN = 'https://api.songbook.kro.kr';
   const VIEWER_ORIGIN = 'https://iamjoshua0924-a11y.github.io/Musicbook/public/viewer/';
   // 안정적인 업로드 전용 엔드포인트(크롤/DB/puppeteer 경로 우회)
   const API_ENDPOINT = `${BACKEND_ORIGIN}/api/chord/upload`;
